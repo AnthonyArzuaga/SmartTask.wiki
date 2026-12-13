@@ -7,230 +7,229 @@
 
 ### A. Project Description
 
-SmartTask is an Android mobile application designed to assist small businesses with employee task management, workplace communication, and daily business operations.
+SmartTask is an Android mobile application which is created to help small businesses in managing tasks assigned to their employees, communication at work, and business operation.
 
 ### B. Project Purpose
 
-The purpose of SmartTask is to provide a centralized platform for organizing employee responsibilities, assigning tasks, monitoring deadlines, and improving communication between employees and managers.
+The aim of the application SmartTask is to create a centralized system of organization of tasks of employees, assignment of tasks, deadlines tracking, and better communication of employees and managers.
 
 ### C. Intended Users
 
-The primary users will include small business owners, managers, supervisors, and employees who need an organized system for managing workplace activities.
+The main target audience of the application includes small business owners, managers, supervisors, and employees.
 
 ## II. Problem Addressing
 
 ### A. Existing Business Challenges
 
-Small businesses may experience difficulties managing employee assignments, communicating workplace information, tracking deadlines, and monitoring productivity.
+Small businesses may find themselves facing certain issues in task management, workplace communication, deadline tracking, and productivity monitoring.
 
 ### B. Proposed Solution
 
-SmartTask will address these challenges by providing a centralized mobile application that organizes employee tasks, workplace communication, and company documents.
+SmartTask is going to resolve these issues through developing a mobile application that will manage employees’ tasks, workplace communications, and corporate documents.
 
 ### C. Expected Benefits
 
-The application is intended to improve workplace organization, reduce communication problems, increase accountability, and help employees complete assigned responsibilities on time.
+This application is supposed to help with better organization at work, communication issues, accountability, and completion of assigned tasks.
 
 ## III. Platform and Development Environment
 
 ### A. Application Platform
 
-SmartTask will be developed as an Android mobile application.
+The SmartTask app will be designed as an Android mobile application.
 
 ### B. Development Environment
 
-Android Studio will serve as the primary application development environment.
+Android Studio will be the platform used to design the application.
 
 ### C. Programming Technologies
 
-Java will be used for application programming, while XML will be used to develop application layouts and user interface elements.
+Programming for the application will be done using Java, whereas XML will be used for designing the application layout and UI components.
 
 ## IV. Front-End and Back-End Support
 
 ### A. Front-End Development
 
-The front end will provide the visual interface through which employees and managers interact with the application.
+The front end will be responsible for giving users a graphical way to use the application.
 
-Java will control application behavior and user interactions.
+Java will dictate how the application runs and interacts with its users.
 
-XML will define screen layouts and interface components.
+XML will be used to layout the screens and the user interface elements.
 
-Application navigation will connect the login page, dashboard, task management, communication, and document management screens.
+Application navigation will include the login, dashboard, task management, communication, and document management screens.
 
 ### B. Back-End Development
 
-The back end will manage application data, user authentication, cloud storage, and communication services.
+The back end will take care of all data-related operations, authentication, cloud storage, and communications.
+SQLite will help us have local database capabilities.
 
-SQLite will provide local database functionality.
+Firebase Authentication will be used to authenticate users.
 
-Firebase Authentication will manage employee login.
+Firebase Cloud Firestore will be used for cloud-based database storage and synchronization.
 
-Firebase Cloud Firestore will support cloud-based data storage and synchronization.
+Firebase Cloud Messaging will give us notifications.
 
-Firebase Cloud Messaging will provide application notifications.
-
-Google Cloud Storage will support company document storage.
+Google Cloud Storage will store company documents.
 
 ## V. Application Functionality
 
 ### A. Employee Authentication
 
-The application will provide a login system that allows authorized employees to access their accounts.
+The application will offer a login feature which will allow for the login into their accounts by the authorized employees.
 
 ### B. Task Management
 
-Employees and managers will be able to access task information, create assignments, update task details, and monitor completion.
+Employees and managers can access information regarding the tasks, assign tasks, modify tasks, and view their status.
 
 ### C. Task Priorities and Deadlines
 
-Tasks will include priority levels and deadlines to help employees organize their responsibilities.
+There will be priorities and deadlines in the tasks to assist employees in organizing their duties.
 
 ### D. Employee Dashboard
 
-The dashboard will display assigned tasks, important deadlines, notifications, and employee activity.
+The dashboard will have all assigned tasks, deadlines, notifications, and activities of the employees.
 
 ### E. Departmental Communication
 
-Employees will have access to departmental announcements and workplace communication.
+Employees will be able to access departmental news and office communication.
 
 ### F. Document Management
 
-Authorized users will be able to access and manage company documents.
+The authorized users will be able to access company documents.
 
 ### G. Productivity Tracking
 
-The application will provide productivity information based on employee task completion and work progress.
+There will be productivity reports provided by the application concerning the performance of the employees in task assignment.
 
 ## VI. Database Management
 
 ### A. SQLite Local Database
 
-SQLite will be used to store application information locally and support basic database operations.
+SQLite will be used for the local storage of information and implementation of basic database actions.
 
 ### B. CRUD Operations
 
-The application database will support Create, Read, Update, and Delete operations.
+The application database will implement create, read, update, and delete operations.
 
-Create operations will allow new tasks and records to be added.
+Create operations will enable creation of new tasks and records.
 
-Read operations will retrieve existing task and employee information.
+Read operations will fetch existing tasks and employees' information.
 
-Update operations will modify existing task details and records.
+Update operations will change the existing task information and records.
 
-Delete operations will remove unnecessary or outdated records.
+Delete operations will delete unnecessary records.
 
 ### C. Firebase Cloud Firestore
 
-Firebase Cloud Firestore will provide cloud-based data storage and synchronization between authorized application users.
+Cloud Firestore from Firebase will enable cloud storage and synchronization between authorized application users.
 
 ### D. Authentication and Cloud Storage
 
-Firebase Authentication will manage employee access, while Google Cloud Storage will support document storage and retrieval.
+Firebase authentication will handle employees' authentication, whereas Google Cloud Storage will handle documents storage.
 
 ## VII. Application Design and Wireframes
 
 ### A. Login Screen
 
-The login screen will provide an interface for employees to authenticate and access the application.
+Login screen: It will help employees in logging in to the application.
 
 ### B. Employee Dashboard
 
-The dashboard will display employee information, assigned responsibilities, upcoming deadlines, and notifications.
+Dashboard: It will have employee details, employee responsibility, deadlines, and notifications.
 
 ### C. Task Management Screen
 
-The task management screen will provide access to task creation, assignment, priority selection, deadline management, and completion tracking.
+Task Management Screen: It will have facility to create task, assign task, set priority, manage deadlines, and track completed tasks.
 
 ### D. Communication Screen
 
-The communication screen will display departmental announcements and workplace updates.
+Communication screen: It will have company announcements and updates at workplace.
 
 ### E. Document Management Screen
 
-The document management screen will provide access to company files and shared documents.
+Document management screen: It will have access to documents and files of the company.
 
 ### F. Productivity Analytics Screen
 
-The productivity screen will display task completion information and employee productivity data.
+Productivity screen: It will have task completion details and productivity of employees.
 
 ### G. Wireframe Development
 
-Wireframes will be created to establish the visual structure, navigation, and layout of the application before completing the full interface implementation.
+Wireframes will be developed to create visual framework of the application before complete interface development.
 
 ## VIII. GitHub and Version Control
 
 ### A. GitHub Repository
 
-GitHub will serve as the primary location for storing SmartTask project files, documentation, and development updates.
+GitHub will be used as the main place where SmartTask project files, documentation, and development progress will be stored.
 
 ### B. README Documentation
 
-The GitHub README.md file will contain the project description, objectives, technologies, functionality, database information, application design, and version history.
+The GitHub README.md file will include the project description, goals, technology stack, features, database details, application architecture, and version history.
 
 ### C. Git Version Control
 
-Git will be used to track modifications, document development progress, and maintain project versions.
+Git will be utilized to track changes, document development progress, and maintain versions of the project.
 
 ### D. Project Updates
 
-Repository commits and documentation updates will provide a history of changes made throughout the development process.
+Commits and updates to repository documentation will create a history of changes throughout the development process.
 
 ### E. GitHub Training Resources
 
-The GitHub Introduction training and Hello World tutorial will provide foundational knowledge of repositories, commits, branches, and project documentation.
+The GitHub Introduction training and Hello World tutorial will provide an understanding of repositories, commits, branches, and project documentation.
 
 ## IX. Version Changelog and Development Progress
 
 ### A. Version 1.0 – Initial Planning
 
-Established the SmartTask project concept, identified the business problem, and defined the initial project objectives.
+Defined the concept of the SmartTask project, determined the business issue and stated the first objectives for the project.
 
 ### B. Version 2.0 – Application Planning
 
-Identified the primary application features, development technologies, and initial screen design concepts.
+Determined the main application features, technologies used in its development and screen designs.
 
 ### C. Version 3.0 – Database and Documentation
 
-Added SQLite database requirements, CRUD functionality, and GitHub project documentation.
+Defined the need to include SQLite database functionality, CRUD and project documentation on GitHub.
 
 ### D. Version 4.0 – Application Development
 
-Planned the development of application screens and implementation of basic application functionality.
+Planned the development of the application screens and implementing its basic functionality.
 
 ### E. Version 5.0 – Cloud Integration and Testing
 
-Planned Firebase integration, cloud database functionality, notification services, and application testing.
+Planned the use of Firebase, cloud database functionality, notifications and testing of the application.
 
 ### F. Final Version – Module 8 Submission
 
-Complete the application, perform functionality testing, finalize documentation, and submit the finished SmartTask project.
+Finalize the application, testing and documenting the finished SmartTask project.
 
 ## X. Future Development
 
 ### A. Interface Development
 
-Create and implement the planned Android application screens.
+Implement the required Android app screens.
 
 ### B. Database Implementation
 
-Develop SQLite database functionality and implement CRUD operations.
+Implement the required database functionality using SQLite.
 
 ### C. Firebase Integration
 
-Connect Firebase Authentication, Firestore, and Cloud Messaging to the application.
+Integrate Firebase Authentication, Firestore, and Firebase Cloud Messaging into the app.
 
 ### D. Application Testing
 
-Test employee authentication, task management, database operations, notifications, and application navigation.
+Test the employee authentication, tasks management, database functions, notifications, and the app navigation.
 
 ### E. Final Documentation
 
-Update the GitHub README, project outline, and changelog to reflect the completed application.
+Update the README on GitHub, project description, and changelog with the final version of the application.
 
 ## XI. Conclusion
 
-SmartTask is designed to provide small businesses with an organized and convenient solution for managing employee responsibilities, improving workplace communication, and monitoring productivity.
+SmartTask has been developed with the intent of offering small business owners with a way of handling employee tasks in an organized manner and communicating with each other while tracking their productivity levels.
 
-The application will combine Android development technologies, SQLite database functionality, and Firebase cloud services to support its primary features.
+It will utilize the Android programming techniques, SQLite database capabilities, as well as Firebase cloud technologies in order to implement its core functionalities.
 
-Through continued development, testing, and documentation, SmartTask will progress from the initial planning phase to a completed Android application for the final Module 8 submission.
+Through the development process, SmartTask will evolve from being at the planning stage to being a fully functional Android application.
